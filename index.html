@@ -178,6 +178,8 @@
 
   footer{border-top:1px solid var(--line);padding:6vh 0 12vh;color:var(--ink-faint);font-size:15px}
 
+  .opt{font-size:12px;font-weight:600;color:var(--ink-faint);background:var(--bg-alt);padding:2px 8px;border-radius:999px;margin-left:4px;white-space:nowrap}
+  .note-line{font-size:15px;color:var(--ink-faint);margin:10px 0 0}
   .switch{
     position:sticky;top:0;z-index:40;
     display:flex;gap:4px;
@@ -250,20 +252,22 @@
     <div class="chk"><input type="checkbox" id="a3"><label for="a3">YouTrack <span class="hint">— проекты <span class="t" data-t="dt">Design Team</span>, в первую очередь <span class="t" data-t="md">MD</span></span></label></div>
     <div class="chk"><input type="checkbox" id="a4"><label for="a4">Figma — команда <a href="https://www.figma.com/files/1319594932253726065/team/1319984029441159338" target="_blank">Designers</a></label></div>
     <div class="chk"><input type="checkbox" id="a5"><label for="a5">VPN <span class="hint">— <a href="https://docs.google.com/document/d/1PV8mOzwxy8EsVnvHBqOd4dQQ76HICid62UAaef-lIjc/edit" target="_blank">инструкция</a>, нужен для тестового стенда и внутренних ресурсов</span></label></div>
-    <div class="chk"><input type="checkbox" id="a6"><label for="a6">Telegram, чат «Inside SW» <span class="hint">— в остальные рабочие чаты добавят постепенно</span></label></div>
+    <div class="chk"><input type="checkbox" id="a6"><label for="a6">Telegram, чат дизайнеров «Inside SW» <span class="hint">— в остальные рабочие чаты добавят постепенно</span></label></div>
     <div class="chk"><input type="checkbox" id="a8"><label for="a8"><span class="t" data-t="mobbin">Mobbin</span> <span class="hint">— общий аккаунт команды, креды лежат в чате дизайнеров</span></label></div>
   </div>
 
   <p class="subhead">Рассказать о себе:</p>
   <div class="checks">
-    <div class="chk"><input type="checkbox" id="a2"><label for="a2">Профиль на <a href="https://spotware.peopleforce.io/" target="_blank">spotware.peopleforce.io</a> <span class="hint">— заполнить данные о себе</span></label></div>
-    <div class="chk"><input type="checkbox" id="a13"><label for="a13">Профиль в Figma <span class="hint">— аватарка и должность, чтобы в файлах было видно, кто над чем работает</span></label></div>
+    <div class="chk"><input type="checkbox" id="a13"><label for="a13">Профиль в Figma <span class="hint">— фото, имя и фамилия, должность</span></label></div>
+    <div class="chk"><input type="checkbox" id="a14"><label for="a14">Профиль в YouTrack <span class="hint">— фото, имя и фамилия, должность</span></label></div>
+    <div class="chk"><input type="checkbox" id="a2"><label for="a2"><a href="https://spotware.peopleforce.io/" target="_blank">PeopleForce</a> <span class="hint">— самому заполняются Licenses &amp; certifications, Family Members и срок действия резидент-пермита. Остальные данные вносит HR</span></label></div>
   </div>
+  <p class="note-line">Так в файлах и задачах сразу видно, кто над чем работает.</p>
 
-  <p class="subhead">Два токена под <span class="t" data-t="maestro">Maestro</span>:</p>
+  <p class="subhead">Токены под <span class="t" data-t="maestro">Maestro</span>:</p>
   <div class="checks">
     <div class="chk"><input type="checkbox" id="a10"><label for="a10">Permanent token в YouTrack <span class="hint">— Profile → Account Security → Permanent Tokens</span></label></div>
-    <div class="chk"><input type="checkbox" id="a11"><label for="a11">GitLab personal access token <span class="hint">— имя ctrader-maestro-mcp, scopes read_api + read_repository, срок год</span></label></div>
+    <div class="chk"><input type="checkbox" id="a11"><label for="a11">GitLab personal access token <span class="opt">по желанию</span> <span class="hint">— без него Maestro работает, просто с меньшим контекстом по коду. Имя ctrader-maestro-mcp, scopes read_api + read_repository, срок год</span></label></div>
   </div>
 
   <p style="margin-top:30px">Технику, лицензии и софт заказываем задачей в YouTrack на проект <strong>NOC</strong> — пригодится и потом, не только на старте.</p>
@@ -272,8 +276,8 @@
 <section>
   <h2>Дни 1–2 · Люди и продукт</h2>
 
-  <p class="big">Команда — девять человек, включая тебя.</p>
-  <p>Полный список с зонами ответственности ниже, в разделе «Команда». На этой неделе важнее два человека: Ирина и Валерия — твои прямые коллеги по мобильному направлению.</p>
+  <p class="big">Знакомство с командой.</p>
+  <p>Полный список с зонами ответственности — во вкладке «Где что искать». На этой неделе важнее два человека: Ирина и Валерия, твои прямые коллеги по мобильному направлению.</p>
 
   <ul class="plain">
     <li><strong>Первый 1:1 с Александром</strong> — зона ответственности и ожидания. Дальше 1:1 раз в неделю: рабочие и нерабочие вопросы, планы. По проектам встречаемся по необходимости.</li>
@@ -282,18 +286,14 @@
 
   <p class="subhead" style="margin-top:34px">Пройди cTrader как пользователь — половина задач первого месяца будет про эти экраны:</p>
   <div class="checks">
-    <div class="chk"><input type="checkbox" id="b1"><label for="b1">Поставить приложение и пройти регистрацию целиком</label></div>
+    <div class="chk"><input type="checkbox" id="b1"><label for="b1">Поставить приложение и пройти регистрацию целиком <span class="hint">— после неё сразу открывается старая главная, онбординга пока нет. Новый раскатывается через TestFlight в следующей версии</span></label></div>
     <div class="chk"><input type="checkbox" id="b2"><label for="b2">Завести демо-счёт</label></div>
     <div class="chk"><input type="checkbox" id="b3"><label for="b3">Посмотреть watchlist</label></div>
     <div class="chk"><input type="checkbox" id="b4"><label for="b4">Посмотреть чарт и торговлю с графика</label></div>
     <div class="chk"><input type="checkbox" id="b5"><label for="b5">Пройти создание ордера</label></div>
   </div>
 
-  <p class="subhead" style="margin-top:34px">Курс от HR — придёт письмом на рабочую почту:</p>
-  <div class="checks">
-    <div class="chk"><input type="checkbox" id="b6"><label for="b6">Начать курс <span class="hint">— можно проходить фоном в течение недели</span></label></div>
-    <div class="chk"><input type="checkbox" id="b7"><label for="b7">Закончить курс</label></div>
-  </div>
+  <p style="margin-top:34px">Обучающий курс присылает learning &amp; development менеджер — он приходит сам в течение первого месяца.</p>
 </section>
 
 <section>
@@ -322,7 +322,7 @@
   <p>Полный процесс — в следующем разделе. Здесь то, что нужно сделать руками.</p>
 
   <ol class="steps">
-    <li><strong>Поставь Maestro</strong> — <code>curl -fsSL https://ctrader-maestro.pages.dev/install.sh | sh</code>. Инсталлятор поднимет зависимости и спросит токены из Дня 1.</li>
+    <li><strong>Поставь Maestro</strong> — инструкция для macOS и Windows на <a href="https://ctrader-maestro.pages.dev/" target="_blank">ctrader-maestro.pages.dev</a>. Инсталлятор поднимет зависимости и спросит токены из Дня 1.</li>
     <li><strong>Прогони <code>/cortana</code></strong> на маленькой учебной фиче — увидишь весь цикл: спек → вопросы → вайрфрейм.</li>
     <li><strong>Сделай вайрфрейм через <code>/studio-mobile</code></strong> и задеплой его через <code>/studio-deploy</code>. Это твой <span class="t" data-t="lane">лейн</span>.</li>
     <li><strong>Прочитай пару эталонных тикетов</strong> в <code>knowledge-base/examples/yt-tickets/</code> — принятый у нас стиль постановки.</li>
@@ -393,10 +393,10 @@
   <div class="row"><span class="k">Александр Мамырин</span><span class="v">Head of Iterative Design and Conversion — руководитель, @mamyrin</span></div>
   <div class="row"><span class="k">Irina Sidorova</span><span class="v">Product Designer — мобильное направление, команда Growe</span></div>
   <div class="row"><span class="k">Valeriia Bulgakova</span><span class="v">Product Designer — мобильная команда</span></div>
-  <div class="row"><span class="k">Polina Krasnova</span><span class="v">UX Researcher — к ней за исследованиями и тестированием интерфейсов</span></div>
+  <div class="row"><span class="k">Polina Krasnova</span><span class="v">UX Researcher — к ней за исследованиями и тестированием интерфейсов. Её нет в чате дизайнеров, пиши напрямую</span></div>
   <div class="row"><span class="k">Radzivon Obukh</span><span class="v">Product Designer — отвечает за большинство AI-активностей команды</span></div>
   <div class="row"><span class="k">Vitaly Savinovskiy</span><span class="v">Product Designer — <span class="t" data-t="cbridge">cBridge</span> и Sandbox</span></div>
-  <div class="row"><span class="k">Anna Bolsheshapova</span><span class="v">Product Designer — партайм, работает на cBridge</span></div>
+  <div class="row"><span class="k">Anna Bolsheshapova</span><span class="v">Product Designer — партайм, работает на cBridge. Её нет в чате дизайнеров, пиши напрямую</span></div>
   <div class="row"><span class="k">Polina Korchuganova</span><span class="v">Product Designer</span></div>
   <div class="row"><span class="k">Artem Nabokov</span><span class="v">Product Designer</span></div>
 </section>
@@ -420,7 +420,7 @@
   <div class="row"><span class="k">Макеты и DS</span><span class="v"><a href="https://www.figma.com/files/1319594932253726065/team/1319984029441159338" target="_blank">Figma · Designers</a></span></div>
   <div class="row"><span class="k">HR-портал</span><span class="v"><a href="https://spotware.peopleforce.io/" target="_blank">PeopleForce</a> — профиль, отпуска, документы, performance</span></div>
   <div class="row"><span class="k">OKR и отчёты</span><span class="v"><a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">Таблица команды</a></span></div>
-  <div class="row"><span class="k">Быстрые вопросы</span><span class="v">Telegram «Inside SW»</span></div>
+  <div class="row"><span class="k">Быстрые вопросы</span><span class="v">Telegram «Inside SW» — чат дизайнеров</span></div>
   <div class="row"><span class="k">Ретро и доски</span><span class="v">Miro</span></div>
 
   <p class="kicker" style="margin-top:38px">Внутри Maestro</p>
