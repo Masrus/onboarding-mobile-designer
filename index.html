@@ -219,7 +219,7 @@
     <div class="chk"><input type="checkbox" id="a3"><label for="a3">YouTrack <span class="hint">— проекты <span class="t" data-t="dt">Design Team</span>, в первую очередь <span class="t" data-t="md">MD</span></span></label></div>
     <div class="chk"><input type="checkbox" id="a4"><label for="a4">Figma — команда <a href="https://www.figma.com/files/1319594932253726065/team/1319984029441159338" target="_blank">Designers</a></label></div>
     <div class="chk"><input type="checkbox" id="a5"><label for="a5">VPN <span class="hint">— <a href="https://docs.google.com/document/d/1PV8mOzwxy8EsVnvHBqOd4dQQ76HICid62UAaef-lIjc/edit" target="_blank">инструкция</a>, нужен для тестового стенда и внутренних ресурсов</span></label></div>
-    <div class="chk"><input type="checkbox" id="a6"><label for="a6">Telegram — рабочие чаты <span class="hint">— список во вкладке «Где что искать», добавят постепенно</span></label></div>
+    <div class="chk"><input type="checkbox" id="a6"><label for="a6">Telegram — рабочие чаты <span class="hint">— список на странице <a href="https://masrus.github.io/ai-first-design-workflow/#/rhythm?lang=ru" target="_blank">«Ритм команды»</a>, добавят постепенно</span></label></div>
     <div class="chk"><input type="checkbox" id="a8"><label for="a8"><span class="t" data-t="mobbin">Mobbin</span> <span class="hint">— общий аккаунт команды, креды лежат в чате дизайнеров</span></label></div>
   </div>
 
@@ -261,18 +261,19 @@
   <h2><span class="t" data-t="maestro">Maestro</span> — с первой недели</h2>
 
   <ol class="steps">
-    <li><strong>Получи permanent token в YouTrack</strong> — Profile → Account Security → Permanent Tokens.</li>
+    <li><strong>Получи permanent token в YouTrack</strong> — открой Profile, затем Account Security, затем Permanent Tokens.</li>
     <li><strong>Поставь Maestro</strong> — инструкция для macOS и Windows на <a href="https://ctrader-maestro.pages.dev/" target="_blank">ctrader-maestro.pages.dev</a>. Инсталлятор поднимет зависимости и спросит токен.</li>
-    <li><strong>Прогони <code>/cortana</code></strong> на маленькой учебной фиче — увидишь весь цикл: спек → вопросы → вайрфрейм.</li>
+    <li><strong>Прогони <code>/cortana</code></strong> на маленькой учебной фиче — увидишь весь цикл: спек, вопросы, вайрфрейм.</li>
     <li><strong>Сделай вайрфрейм через <code>/studio-mobile</code></strong> и задеплой его через <code>/studio-deploy</code>. Это твой <span class="t" data-t="lane">лейн</span>.</li>
     <li><strong>Прочитай пару эталонных тикетов</strong> в <code>knowledge-base/examples/yt-tickets/</code> — принятый у нас стиль постановки.</li>
   </ol>
+  <p>Те же шаги и остальные команды — в карточке Maestro на странице <a href="https://masrus.github.io/ai-first-design-workflow/#/tools/maestro?lang=ru" target="_blank">«Инструменты»</a>.</p>
 </section>
 
 <section>
   <h2>Про компанию</h2>
 
-  <p>Прочитать <strong>Benefits Directory</strong> и <strong>Cyprus Guide</strong> — бенефиты Spotware и жизнь на Кипре. Ссылки во вкладке «Где что искать», обе работают через VPN.</p>
+  <p>Прочитать <strong>Benefits Directory</strong> и <strong>Cyprus Guide</strong> — бенефиты Spotware и жизнь на Кипре. Ссылки на странице <a href="https://masrus.github.io/ai-first-design-workflow/#/lost/company?lang=ru" target="_blank">«Я потерялся»</a>, обе работают через VPN.</p>
   <p>Обучающий курс присылает learning &amp; development менеджер — он приходит сам в течение первого месяца.</p>
 </section>
 </div>
@@ -291,12 +292,12 @@
 
   <div class="meet">
     <h3><span class="t" data-t="atlas">Atlas</span></h3>
-    <p>Новая, заточенная под AI. Задумана как копия Summer 2025, но местами уже разошлась.</p>
+    <p>Новая, заточенная под AI. Задумана как копия Summer 2025, но местами уже разошлась. Компоненты и их пропсы — в <code>studio/.ds-index.md</code>.</p>
   </div>
 
   <div class="meet">
-    <h3>Три правила</h3>
-    <p>Компоненты с 🚫 — deprecated, у каждого есть замена в той же библиотеке. <code>accent/*</code> — только семантика: P&amp;L, ошибки, buy/sell, а не обычное selected-состояние. Слои фона идут по порядку: background/secondary → background/primary → buttonBackground/*.</p>
+    <h3>Правила дизайн-системы</h3>
+    <p>Три коротких правила (deprecated-компоненты, <code>accent/*</code>, порядок слоёв фона) собраны на <a href="https://masrus.github.io/ai-first-design-workflow/#/workflow/stage-04?lang=ru" target="_blank">этапе 04 процесса</a>.</p>
   </div>
 
   <div class="meet">
@@ -309,13 +310,13 @@
   <h2>Как мы работаем</h2>
 
   <div class="meet">
-    <h3><a href="https://masrus.github.io/ai-first-design-workflow/" target="_blank">AI-first Design Workflow</a></h3>
-    <p>Основной источник: весь процесс от брифа и исследования до передачи в разработку и дизайн-ревью.</p>
+    <h3><a href="https://masrus.github.io/ai-first-design-workflow/#/workflow?lang=ru" target="_blank">AI-first Design Workflow</a></h3>
+    <p>Основной источник: весь процесс от брифа и исследования до передачи в разработку и дизайн-ревью. Там же <a href="https://masrus.github.io/ai-first-design-workflow/#/tools?lang=ru" target="_blank">инструменты</a> команды: Maestro, генераторы ассетов и презентаций, Фидбек Аналайзер и другие.</p>
   </div>
 
   <div class="meet">
     <h3><a href="https://masrus.github.io/ai-in-design-team/" target="_blank">ai-in-design-team</a></h3>
-    <p>Что уже собрано командой вокруг AI — Maestro, Broker Assets Generator и другие проекты.</p>
+    <p>Что уже собрано командой вокруг AI — проекты и эксперименты.</p>
   </div>
 
   <div class="meet">
@@ -325,31 +326,8 @@
 </section>
 
 <section>
-  <h2>Встречи</h2>
-
-    <div class="meet">
-    <p class="eyebrow">Понедельник, 12:00–12:30</p>
-    <h3>🤟 Design Planning</h3>
-    <p>Планирование работы дизайн-команды на неделю: кто что берёт, что в приоритете, где нужна помощь.</p>
-  </div>
-
-  <div class="meet">
-    <p class="eyebrow">Пятница, 17:00–18:00</p>
-    <h3>🍳 Смотрим макеты, штурмим и планируем</h3>
-    <p>Совместный просмотр макетов, обсуждение идей, мозговой штурм. Сюда приносят и готовое, и сырое — это основное место, где решения обсуждаются всей командой.</p>
-  </div>
-
-  <div class="meet">
-    <p class="eyebrow">Раз в неделю</p>
-    <h3>1:1 с Александром</h3>
-    <p>Рабочие и нерабочие вопросы, планы, что мешает и чего не хватает. По конкретным проектам встречаемся отдельно, когда это нужно.</p>
-  </div>
-
-  <div class="meet">
-    <p class="eyebrow">Раз в неделю, в чате</p>
-    <h3>Product Design Peer Review</h3>
-    <p>У каждого дизайнера свой день публикации. Выкладывай наработки — экраны, находки, развилки. Отсюда другие команды берут решения, и из этих же постов собираются отчёты.</p>
-  </div>
+  <h2>Встречи и чаты</h2>
+  <p>Недельный ритм команды: Design Planning в понедельник, пятничная встреча «Смотрим макеты, штурмим и планируем», 1:1 с Александром и Product Design Peer Review. Время, описания и список рабочих чатов — на странице <a href="https://masrus.github.io/ai-first-design-workflow/#/rhythm?lang=ru" target="_blank">«Ритм команды»</a>.</p>
 </section>
 
 <section>
@@ -381,77 +359,15 @@
 </section>
 
 <section>
-  <h2>Telegram</h2>
-
-  <div class="row"><span class="k">Product Design Peer Review</span><span class="v">Публикация макетов по расписанию, у каждого свой день. Отсюда берутся решения для переиспользования и собираются отчёты.</span></div>
-  <div class="row"><span class="k">Inside SW</span><span class="v">Внутренний канал только для дизайнеров.</span></div>
-  <div class="row"><span class="k">Чисто дизайнерское</span><span class="v">Общение дизайнеров и профессиональные обсуждения.</span></div>
-  <div class="row"><span class="k">TopFX CA, Website &amp; Mobile — Design</span><span class="v">Вся дизайн-команда TopFX.</span></div>
-  <div class="row"><span class="k">Design: cBridge</span><span class="v">cBridge, antifraud и внутренняя CRM.</span></div>
-</section>
-
-<section>
-  <h2>YouTrack</h2>
-
-  <p>Задачи живут в группе проектов Design Team. Твой основной — <strong>MD</strong>. Остальные полезно знать: по ним видно, куда смотреть, когда вопрос выходит за мобайл.</p>
+  <h2>Где что искать</h2>
+  <p class="lead">Твои основные места на первое время:</p>
 
   <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/MD" target="_blank">MD</a> · Design Mobile</span><span class="v">Мобильные приложения. Твой дом.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DSGN" target="_blank">DSGN</a> · Design</span><span class="v">Общий дизайнерский проект и база знаний команды.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DSB" target="_blank">DSB</a> · Design: Sandbox</span><span class="v">Наш брокер TopFX.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DWM" target="_blank">DWM</a> · Design: cTrader Web, Mac, Windows</span><span class="v">Всё по десктопному cTrader.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DST" target="_blank">DST</a> · Design: Store</span><span class="v">Веб-стор и стор внутри приложения.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DC" target="_blank">DC</a> · Design: cAdmin</span><span class="v">Брокерский бэк-офис, там же cBridge.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/XD" target="_blank">XD</a> · Branding Design</span><span class="v">Только брендинг и подготовка презентаций.</span></div>
-  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/NOC" target="_blank">NOC</a></span><span class="v">Не дизайнерский, но нужный: сюда задача на технику, лицензии и доступы к сервисам.</span></div>
-</section>
-
-<section>
-  <h2>Figma</h2>
-
-  <h3 class="grp">Основное для мобайла</h3>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/178868209" target="_blank">Мобилки</a></span><span class="v">Продуктовые файлы мобильного направления.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/234556274" target="_blank">Дизайн-системы</a></span><span class="v">Summer 2025, Atlas и остальные библиотеки.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/625607062" target="_blank">TopFX</a></span><span class="v">Наш собственный брокер.</span></div>
 
-  <h3 class="grp">Рядом и полезно</h3>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/542492516" target="_blank">For work</a></span><span class="v">Рабочие черновики.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/701997111" target="_blank">Chartix</a></span><span class="v">Графики и чарты.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/293521006" target="_blank">Copy</a></span><span class="v">Тексты и копирайт.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/202845346" target="_blank">Десктоп и веб</a></span><span class="v">cTrader Web, Windows.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/182017255" target="_blank">Mac cTrader</a></span><span class="v">Десктопное приложение под macOS.</span></div>
-
-  <h3 class="grp">Другие направления</h3>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/178854089" target="_blank">Store</a></span><span class="v">Веб-стор и стор внутри приложения.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/292909951" target="_blank">cTrader Admin</a></span><span class="v">Брокерский бэк-офис.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/182390712" target="_blank">Маркетинг</a></span><span class="v">Лендинги, письма, промо.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/448025425" target="_blank">HR и внутренние продукты</a></span><span class="v">Внутренние инструменты компании.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/287379096" target="_blank">Mailer</a></span><span class="v">Почтовые рассылки.</span></div>
-
-  <h3 class="grp">Команды</h3>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/team/1319984029441159338" target="_blank">Designers</a></span><span class="v">Основная команда — все папки выше внутри неё.</span></div>
-  <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/team/1472694981105698297" target="_blank">cBridge</a></span><span class="v">Отдельная команда: cBridge, antifraud, внутренняя CRM.</span></div>
-</section>
-
-<section>
-  <h2>Остальное</h2>
-
-  <h3 class="grp">Системы</h3>
-  <div class="row"><span class="k">HR-портал</span><span class="v"><a href="https://spotware.peopleforce.io/" target="_blank">PeopleForce</a> — профиль, отпуска, документы, performance</span></div>
-  <div class="row"><span class="k">OKR и отчёты</span><span class="v"><a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">Таблица команды</a></span></div>
-  <div class="row"><span class="k">Бенефиты</span><span class="v"><a href="https://studio.vibe.spotwa.re/product/pr-002-benefits-directory/" target="_blank">Benefits Directory</a> <span class="vpn">VPN</span></span></div>
-  <div class="row"><span class="k">Про Кипр</span><span class="v"><a href="https://studio.vibe.spotwa.re/general/cyprus-guide/" target="_blank">Cyprus Guide</a> <span class="vpn">VPN</span></span></div>
-
-  <h3 class="grp">Внутри Maestro</h3>
-  <div class="row"><span class="k">База знаний</span><span class="v"><code>knowledge-base/</code> — company, principles, users, team-learnings</span></div>
-  <div class="row"><span class="k">Глоссарий</span><span class="v"><code>knowledge-base/domain.md</code> — трейдинговые термины, пригодится в первые недели</span></div>
-  <div class="row"><span class="k">Каталог компонентов</span><span class="v"><code>studio/.ds-catalog.md</code> — источник правды по пропсам Atlas</span></div>
-
-  <h3 class="grp">Референсы</h3>
-  <div class="row"><span class="k">iOS</span><span class="v"><a href="https://developer.apple.com/design/human-interface-guidelines/designing-for-ios" target="_blank">Apple HIG</a></span></div>
-  <div class="row"><span class="k">Apple ресурсы</span><span class="v"><a href="https://developer.apple.com/design/resources/" target="_blank">SF Pro и другое</a></span></div>
-  <div class="row"><span class="k">Android</span><span class="v"><a href="https://m3.material.io/" target="_blank">Material Design 3</a></span></div>
-  <div class="row"><span class="k">Иконки</span><span class="v"><a href="https://fonts.google.com/icons" target="_blank">Google Fonts Icons</a></span></div>
-  <div class="row"><span class="k">Мудборд команды</span><span class="v"><a href="https://ru.pinterest.com/mamyrin/mood-board-sw/" target="_blank">Pinterest</a></span></div>
+  <p>Всё остальное — остальные проекты YouTrack, папки и команды Figma, системы, Maestro и референсы (Apple HIG, Material Design 3, иконки, мудборд) — на странице <a href="https://masrus.github.io/ai-first-design-workflow/#/lost?lang=ru" target="_blank">«Я потерялся»</a>. Там же задачи на технику и доступы (проект NOC).</p>
 </section>
 </div>
 
