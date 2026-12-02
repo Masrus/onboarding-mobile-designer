@@ -54,32 +54,32 @@
   .lede{font-size:21px;line-height:1.45;color:var(--ink-soft);margin:0 0 14px;letter-spacing:-0.015em}
   .lede.small{font-size:19px;color:var(--ink-faint)}
 
-  section{padding:7vh 0;border-top:1px solid var(--line)}
+  section{padding:0 0 6vh}
   h2{
-    font-size:14px;
+    font-size:30px;
+    line-height:1.18;
+    letter-spacing:-0.025em;
     font-weight:600;
-    color:var(--ink-faint);
-    letter-spacing:0.01em;
-    margin:0 0 28px;
+    margin:0 0 18px;
   }
   h3{
-    font-size:27px;
-    line-height:1.2;
-    letter-spacing:-0.022em;
+    font-size:21px;
+    line-height:1.25;
+    letter-spacing:-0.018em;
     font-weight:600;
-    margin:0 0 14px;
+    margin:0 0 8px;
   }
   p{margin:0 0 18px}
-  .big{
-    font-size:27px;
-    line-height:1.28;
-    letter-spacing:-0.022em;
-    font-weight:600;
-    margin:0 0 20px;
+  .lead{
+    font-size:20px;
+    line-height:1.45;
+    letter-spacing:-0.012em;
+    color:var(--ink-soft);
+    margin:0 0 22px;
   }
   strong{font-weight:600}
-  a{color:var(--link);text-decoration:none}
-  a:hover{text-decoration:underline}
+  a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(134,134,139,.4)}
+  a:hover{border-bottom-color:var(--ink)}
   code{
     font-family:ui-monospace,"SF Mono",Menlo,monospace;
     font-size:0.9em;
@@ -88,21 +88,8 @@
     border-radius:6px;
     letter-spacing:0;
   }
-  .quote{
-    color:var(--ink-soft);
-    border-left:2px solid var(--line);
-    padding-left:20px;
-    margin:0 0 20px;
-  }
-  .block{margin:0 0 52px}
-  .block:last-child{margin-bottom:0}
   .kicker{font-size:15px;color:var(--ink-faint);margin:0 0 6px}
-  .day-meta{font-size:15px;color:var(--ink-faint);margin:-8px 0 16px}
 
-  ul.plain{list-style:none;padding:0;margin:0 0 20px}
-  ul.plain li{padding:0 0 13px 0;color:var(--ink-soft)}
-  ul.plain li:last-child{padding-bottom:0}
-  ul.plain li strong{color:var(--ink)}
 
   ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
   ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 44px;margin:0;color:var(--ink-soft)}
@@ -119,9 +106,8 @@
   .checks{margin:0 0 8px}
   .chk{
     display:flex;gap:13px;align-items:flex-start;
-    padding:13px 0;border-bottom:1px solid var(--line);
+    padding:9px 0;
   }
-  .chk:first-child{border-top:1px solid var(--line)}
   .chk input{
     margin:5px 0 0;flex-shrink:0;
     width:17px;height:17px;accent-color:var(--link);cursor:pointer;
@@ -133,40 +119,21 @@
   .subhead{font-size:15px;color:var(--ink-faint);margin:30px 0 0}
 
   .row{
-    display:grid;grid-template-columns:150px 1fr;gap:16px;
-    padding:13px 0;border-bottom:1px solid var(--line);
+    display:grid;grid-template-columns:170px 1fr;gap:16px;
+    padding:10px 0;
     align-items:baseline;
   }
-  .row:first-of-type{border-top:1px solid var(--line)}
   .row .k{font-weight:600;font-size:16px}
   .row .v{color:var(--ink-soft);font-size:16px}
 
-  .stage{padding:20px 0 22px;border-bottom:1px solid var(--line)}
-  .stage:first-of-type{border-top:1px solid var(--line)}
-  .stage.core{background:var(--warm);margin:0 -20px;padding:20px;border-radius:14px;border-bottom:none}
-  .stage-n{font-size:15px;color:var(--ink-faint);margin:0 0 2px}
-  .stage h4{font-size:21px;font-weight:600;letter-spacing:-0.018em;margin:0 0 12px;line-height:1.25}
-  .stage .pair{font-size:16px;color:var(--ink-soft);margin:0 0 6px}
-  .stage .pair b{color:var(--ink);font-weight:600}
-  .stage .m{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
-  .stage.core .m{border-top-color:rgba(178,80,0,.18)}
-  .stage .m-label{font-size:13px;font-weight:600;color:var(--ink-faint);margin:0 0 8px}
-  .stage.core .m-label{color:var(--warm-ink)}
-  .stage .m-item{font-size:16px;color:var(--ink-soft);margin:0 0 7px;line-height:1.5}
-  .stage .m-item b{color:var(--ink);font-weight:600}
-  .stage .res{margin-top:12px;font-size:16px;color:var(--ink-faint)}
-  .stage .res b{color:var(--ink-soft);font-weight:600}
 
-  .stat{background:var(--bg-alt);border-radius:18px;padding:26px;margin:0 0 22px}
-  .stat p{margin:0;color:var(--ink-soft)}
-  .stat p:first-child{color:var(--ink);font-weight:600;margin-bottom:8px}
 
   .t{
-    color:var(--link);cursor:pointer;
-    border-bottom:1px dotted rgba(0,113,227,.45);
+    color:var(--ink);font-weight:600;cursor:pointer;
+    border-bottom:1px dotted rgba(134,134,139,.7);
     white-space:nowrap;
   }
-  .t:hover{border-bottom-style:solid}
+  .t:hover{border-bottom-color:var(--ink)}
   #pop{
     position:absolute;max-width:300px;
     background:rgba(30,30,32,.97);color:#f5f5f7;
@@ -176,14 +143,11 @@
   }
   #pop b{display:block;font-weight:600;margin-bottom:3px}
 
-  footer{border-top:1px solid var(--line);padding:6vh 0 12vh;color:var(--ink-faint);font-size:15px}
+  footer{padding:2vh 0 12vh;color:var(--ink-faint);font-size:15px}
 
-  .opt{font-size:12px;font-weight:600;color:var(--ink-faint);background:var(--bg-alt);padding:2px 8px;border-radius:999px;margin-left:4px;white-space:nowrap}
   .note-line{font-size:15px;color:var(--ink-faint);margin:10px 0 0}
   .vpn{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--warm-ink);background:var(--warm);padding:2px 7px;border-radius:999px;margin-left:6px;vertical-align:1px}
-  .meet{padding:22px 0;border-bottom:1px solid var(--line)}
-  .meet:first-of-type{border-top:1px solid var(--line)}
-  .meet:last-of-type{border-bottom:none}
+  .meet{padding:0 0 28px}
   .meet-when{font-size:15px;color:var(--ink-faint);margin:0 0 4px}
   .meet h3{font-size:23px;margin:0 0 8px}
   .meet p:last-child{margin:0;color:var(--ink-soft)}
@@ -213,16 +177,16 @@
   .seg.active{background:var(--ink);color:var(--bg);font-weight:600}
   .view{display:none}
   .view.active{display:block}
-  .view > section:first-child{border-top:none}
+  .view > section:first-child{padding-top:0}
 
   @media (max-width:600px){
     body{font-size:16px}
     header{padding:9vh 0 6vh}
     .lede{font-size:19px}
-    .big,h3{font-size:23px}
-    .stage h4{font-size:19px}
+    h2{font-size:25px}
+    h3{font-size:19px}
+    .lead{font-size:18px}
     .row{grid-template-columns:1fr;gap:2px}
-    .stage.core{margin:0;padding:18px}
     .seg{font-size:14px;padding:8px 14px}
     .switch{margin-bottom:0}
   }
@@ -250,7 +214,6 @@
 <section>
   <h2>Доступы</h2>
 
-  <p class="big">Начнём с доступов.</p>
   <p>Отмечай по мере получения. Что-то может прийти не в первый день — если чего-то не хватает, напиши HR или Александру.</p>
 
   <div class="checks">
@@ -282,11 +245,10 @@
 <section>
   <h2>Продукт</h2>
 
-  <p class="big">Пройди cTrader как пользователь.</p>
-  <p>Половина задач первого месяца будет про эти экраны.</p>
+  <p class="lead">Пройди cTrader как пользователь — половина задач первого месяца будет про эти экраны.</p>
 
   <div class="checks">
-    <div class="chk"><input type="checkbox" id="b1"><label for="b1">Поставить <a href="https://apps.apple.com/cy/app/ctrader-cfd-trading-charts/id767428811" target="_blank">cTrader</a> и пройти регистрацию целиком <span class="hint">— после неё сразу открывается старая главная, онбординга пока нет. Новый раскатывается через TestFlight в следующей версии</span></label></div>
+    <div class="chk"><input type="checkbox" id="b1"><label for="b1">Поставить <a href="https://apps.apple.com/cy/app/ctrader-cfd-trading-charts/id767428811" target="_blank">cTrader</a> и пройти регистрацию целиком</label></div>
     <div class="chk"><input type="checkbox" id="b2"><label for="b2">Завести демо-счёт</label></div>
     <div class="chk"><input type="checkbox" id="b3"><label for="b3">Посмотреть watchlist</label></div>
     <div class="chk"><input type="checkbox" id="b4"><label for="b4">Посмотреть чарт и торговлю с графика</label></div>
@@ -294,17 +256,17 @@
   </div>
 
   <p class="subhead" style="margin-top:34px">Теперь то же самое у нашего брокера:</p>
+  <p class="note-line" style="margin:6px 0 14px">TopFX — не отдельная платформа, а брокерская версия cTrader: в ней работают только аккаунты TopFX, тогда как обычное приложение поддерживает разных брокеров.</p>
   <div class="checks">
     <div class="chk"><input type="checkbox" id="b8"><label for="b8">Поставить <span class="t" data-t="topfx">TopFX cTrader</span> — <a href="https://apps.apple.com/cy/app/topfx-ctrader-forex-stocks/id850238682" target="_blank">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.topfx.ct" target="_blank">Google Play</a></label></div>
     <div class="chk"><input type="checkbox" id="b9"><label for="b9">Сравнить с обычным cTrader <span class="hint">— чем отличается брендинг и пользовательский опыт</span></label></div>
   </div>
-  <p class="note-line">TopFX — не отдельная платформа, а брокерская версия cTrader: в ней работают только аккаунты TopFX, тогда как обычное приложение поддерживает разных брокеров.</p>
 </section>
 
 <section>
   <h2><span class="t" data-t="maestro">Maestro</span></h2>
 
-  <p class="big">Maestro и Figma — оба с первой недели.</p>
+  <p class="lead">Maestro и Figma — оба с первой недели.</p>
 
   <ol class="steps">
     <li><strong>Получи permanent token в YouTrack</strong> — Profile → Account Security → Permanent Tokens.</li>
@@ -321,38 +283,60 @@
 
 <section>
   <h2>Дизайн-система</h2>
+  <p class="lead">У нас две дизайн-системы, и у каждой своя роль.</p>
 
-  <p class="big">У нас две дизайн-системы.</p>
-  <p><strong><span class="t" data-t="summer">DS cTrader Summer 2025</span></strong> — то, что реально используется в cTrader. Источник правды для продуктовых задач.</p>
-  <p><strong><span class="t" data-t="atlas">Atlas</span></strong> — новая, заточенная под AI. Должна повторять Summer 2025, но местами уже разъехалась.</p>
+  <div class="meet">
+    <p class="meet-when">Источник правды</p>
+    <h3><span class="t" data-t="summer">DS cTrader Summer 2025</span></h3>
+    <p>То, что реально используется в cTrader. При расхождении с Atlas правильный ответ здесь — и скажи команде, что разъехалось.</p>
+  </div>
 
-  <p class="quote">Видишь расхождение между ними — считай правильным Summer 2025 и скажи команде.</p>
+  <div class="meet">
+    <p class="meet-when">Новая, заточена под AI</p>
+    <h3><span class="t" data-t="atlas">Atlas</span></h3>
+    <p>Задумана как копия Summer 2025, но местами уже разошлась.</p>
+  </div>
 
-  <p style="margin-top:34px">Три правила, про которые стоит знать заранее:</p>
-  <ul class="plain">
-    <li><strong>Компоненты с 🚫 — deprecated.</strong> У каждого есть замена в той же библиотеке.</li>
-    <li><strong><code>accent/*</code> — только семантика.</strong> P&amp;L, ошибки, buy/sell. Не обычное selected-состояние.</li>
-    <li><strong>Слои фона идут по порядку:</strong> background/secondary → background/primary → buttonBackground/*.</li>
-  </ul>
+  <div class="meet">
+    <p class="meet-when">Три правила</p>
+    <h3>Что стоит знать заранее</h3>
+    <p>Компоненты с 🚫 — deprecated, у каждого есть замена в той же библиотеке. <code>accent/*</code> — только семантика: P&amp;L, ошибки, buy/sell, а не обычное selected-состояние. Слои фона идут по порядку: background/secondary → background/primary → buttonBackground/*.</p>
+  </div>
 
-  <p style="margin-top:34px">Файлы в Figma организованы по <span class="t" data-t="jtbd">JTBD</span>-сценариям: Discovery, Trading from Watchlist, Chart Trading, Positions / Modify, Algo, Control.</p>
+  <div class="meet">
+    <p class="meet-when">Структура файлов</p>
+    <h3><span class="t" data-t="jtbd">JTBD</span>-сценарии</h3>
+    <p>Файлы в Figma сгруппированы по задачам пользователя: Discovery, Trading from Watchlist, Chart Trading, Positions / Modify, Algo, Control.</p>
+  </div>
 </section>
 
 <section>
   <h2>Как мы работаем</h2>
+  <p class="lead">Три материала, по которым видно, как устроена работа команды.</p>
 
-  <div class="stat">
-    <p>Изучи <a href="https://masrus.github.io/ai-first-design-workflow/" target="_blank">AI-first Design Workflow</a>.</p>
-    <p>Там описан весь процесс: от брифа и исследования до передачи в разработку и дизайн-ревью. Это основной источник про то, как устроена работа команды.</p>
+  <div class="meet">
+    <p class="meet-when">Основной источник</p>
+    <h3><a href="https://masrus.github.io/ai-first-design-workflow/" target="_blank">AI-first Design Workflow</a></h3>
+    <p>Весь процесс: от брифа и исследования до передачи в разработку и дизайн-ревью.</p>
   </div>
 
-  <p style="margin-top:30px">Ещё посмотри <a href="https://masrus.github.io/ai-in-design-team/" target="_blank">ai-in-design-team</a> — что уже собрано командой вокруг AI, и <a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">OKR и отчёты</a> — чем мы живём в этом квартале.</p>
+  <div class="meet">
+    <p class="meet-when">Что уже собрано командой</p>
+    <h3><a href="https://masrus.github.io/ai-in-design-team/" target="_blank">ai-in-design-team</a></h3>
+    <p>Проекты команды вокруг AI — Maestro, Broker Assets Generator и другие.</p>
+  </div>
+
+  <div class="meet">
+    <p class="meet-when">Цели квартала</p>
+    <h3><a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">OKR и отчёты</a></h3>
+    <p>Таблица команды: чем мы живём в этом квартале и как считаем результат.</p>
+  </div>
 </section>
 
 <section>
   <h2>Встречи</h2>
 
-  <p class="big">Два регулярных сбора команды и 1:1.</p>
+  <p class="lead">Два регулярных сбора команды и 1:1.</p>
 
   <div class="meet">
     <p class="meet-when">Понедельник, 12:00–12:30</p>
@@ -381,13 +365,19 @@
 
 <section>
   <h2>Первая задача</h2>
+  <p class="lead">Возьми небольшую задачу и проведи её целиком по процессу.</p>
 
-  <p>Возьми небольшую задачу и проведи её целиком по процессу — включая блок-схему и вайрфреймы до макета. На этих двух шагах становится видно, как задача устроена целиком.</p>
+  <div class="meet">
+    <p class="meet-when">До макета</p>
+    <h3>Блок-схема и вайрфреймы</h3>
+    <p>На этих двух шагах становится видно, как задача устроена целиком.</p>
+  </div>
 
-  <ul class="plain">
-    <li>Покажи драфт команде на промежуточном этапе — так удобнее обсуждать.</li>
-    <li>Раз в неделю выкладывай наработки в Product Design Peer Review — оттуда другие команды берут решения и переиспользуют их.</li>
-  </ul>
+  <div class="meet">
+    <p class="meet-when">По ходу работы</p>
+    <h3>Покажи драфт команде</h3>
+    <p>На промежуточном этапе обсуждать удобнее, чем по готовому макету. Раз в неделю выкладывай наработки в Product Design Peer Review.</p>
+  </div>
 </section>
 </div>
 
@@ -425,6 +415,7 @@
   <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DST" target="_blank">DST</a> · Design: Store</span><span class="v">Веб-стор и стор внутри приложения.</span></div>
   <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/DC" target="_blank">DC</a> · Design: cAdmin</span><span class="v">Брокерский бэк-офис, там же cBridge.</span></div>
   <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/XD" target="_blank">XD</a> · Branding Design</span><span class="v">Только брендинг и подготовка презентаций.</span></div>
+  <div class="row"><span class="k"><a href="https://yt.ctrader.com/projects/NOC" target="_blank">NOC</a></span><span class="v">Не дизайнерский, но нужный: сюда задача на технику, лицензии и доступы к сервисам.</span></div>
 </section>
 
 <section>
@@ -462,7 +453,6 @@
   <div class="row"><span class="k">OKR и отчёты</span><span class="v"><a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">Таблица команды</a></span></div>
   <div class="row"><span class="k">Бенефиты</span><span class="v"><a href="https://studio.vibe.spotwa.re/product/pr-002-benefits-directory/" target="_blank">Benefits Directory</a> <span class="vpn">VPN</span></span></div>
   <div class="row"><span class="k">Про Кипр</span><span class="v"><a href="https://studio.vibe.spotwa.re/general/cyprus-guide/" target="_blank">Cyprus Guide</a> <span class="vpn">VPN</span></span></div>
-  <div class="row"><span class="k">Техника и софт</span><span class="v">Задача в YouTrack на проект <a href="https://yt.ctrader.com/projects/NOC" target="_blank">NOC</a> — техника, лицензии, доступы к сервисам</span></div>
 
   <p class="kicker" style="margin-top:38px">Внутри Maestro</p>
   <div class="row"><span class="k">База знаний</span><span class="v"><code>knowledge-base/</code> — company, principles, users, team-learnings</span></div>
