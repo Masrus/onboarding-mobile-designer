@@ -88,7 +88,6 @@
     border-radius:6px;
     letter-spacing:0;
   }
-  .kicker{font-size:15px;color:var(--ink-faint);margin:0 0 6px}
 
 
   ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
@@ -116,7 +115,6 @@
   .chk .hint{color:var(--ink-faint);font-size:15px}
   .chk.done label{color:var(--ink-faint);text-decoration:line-through}
   .chk.done .hint{text-decoration:none}
-  .subhead{font-size:15px;color:var(--ink-faint);margin:30px 0 0}
 
   .row{
     display:grid;grid-template-columns:170px 1fr;gap:16px;
@@ -145,12 +143,15 @@
 
   footer{padding:2vh 0 12vh;color:var(--ink-faint);font-size:15px}
 
-  .note-line{font-size:15px;color:var(--ink-faint);margin:10px 0 0}
+  .note{font-size:15px;color:var(--ink-faint);margin:0 0 14px}
   .vpn{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--warm-ink);background:var(--warm);padding:2px 7px;border-radius:999px;margin-left:6px;vertical-align:1px}
   .meet{padding:0 0 28px}
-  .meet-when{font-size:15px;color:var(--ink-faint);margin:0 0 4px}
-  .meet h3{font-size:23px;margin:0 0 8px}
+  .eyebrow{font-size:15px;color:var(--ink-faint);margin:0 0 4px}
   .meet p:last-child{margin:0;color:var(--ink-soft)}
+  h3 + .checks, h3 + .note{margin-top:0}
+  .group{margin:34px 0 0}
+  h3.grp{margin:34px 0 10px}
+  section > h3.grp:first-of-type{margin-top:0}
   .switch{
     position:sticky;top:0;z-index:40;
     display:flex;gap:4px;
@@ -213,7 +214,6 @@
 
 <section>
   <h2>Доступы</h2>
-
   <p>Отмечай по мере получения. Что-то может прийти не в первый день — если чего-то не хватает, напиши HR или Александру.</p>
 
   <div class="checks">
@@ -225,26 +225,19 @@
     <div class="chk"><input type="checkbox" id="a8"><label for="a8"><span class="t" data-t="mobbin">Mobbin</span> <span class="hint">— общий аккаунт команды, креды лежат в чате дизайнеров</span></label></div>
   </div>
 
-  <p class="subhead">Рассказать о себе — так в файлах и задачах сразу видно, кто над чем работает:</p>
-  <div class="checks">
-    <div class="chk"><input type="checkbox" id="a13"><label for="a13">Профиль в Figma <span class="hint">— фото, имя и фамилия, должность</span></label></div>
-    <div class="chk"><input type="checkbox" id="a14"><label for="a14">Профиль в YouTrack <span class="hint">— фото, имя и фамилия, должность</span></label></div>
-    <div class="chk"><input type="checkbox" id="a2"><label for="a2"><a href="https://spotware.peopleforce.io/" target="_blank">PeopleForce</a> <span class="hint">— самому заполняются Licenses &amp; certifications, Family Members и срок действия резидент-пермита. Остальные данные вносит HR</span></label></div>
+  <div class="group">
+    <h3>Профили</h3>
+    <p class="note">Чтобы в файлах и задачах сразу было видно, кто над чем работает.</p>
+    <div class="checks">
+      <div class="chk"><input type="checkbox" id="a13"><label for="a13">Figma <span class="hint">— фото, имя и фамилия, должность</span></label></div>
+      <div class="chk"><input type="checkbox" id="a14"><label for="a14">YouTrack <span class="hint">— фото, имя и фамилия, должность</span></label></div>
+      <div class="chk"><input type="checkbox" id="a2"><label for="a2"><a href="https://spotware.peopleforce.io/" target="_blank">PeopleForce</a> <span class="hint">— самому заполняются Licenses &amp; certifications, Family Members и срок действия резидент-пермита. Остальные данные вносит HR</span></label></div>
+    </div>
   </div>
 </section>
 
 <section>
-  <h2>Про компанию</h2>
-
-  <div class="checks">
-    <div class="chk"><input type="checkbox" id="a15"><label for="a15">Прочитать <strong>Benefits Directory</strong> и <strong>Cyprus Guide</strong> <span class="hint">— бенефиты Spotware и жизнь на Кипре. Ссылки во вкладке «Где что искать», обе работают через VPN</span></label></div>
-  </div>
-
-  <p style="margin-top:26px">Обучающий курс присылает learning &amp; development менеджер — он приходит сам в течение первого месяца.</p>
-</section>
-<section>
-  <h2>Продукт</h2>
-
+  <h2>Знакомство с продуктом</h2>
   <p class="lead">Пройди cTrader как пользователь — половина задач первого месяца будет про эти экраны.</p>
 
   <div class="checks">
@@ -255,18 +248,18 @@
     <div class="chk"><input type="checkbox" id="b5"><label for="b5">Пройти создание ордера</label></div>
   </div>
 
-  <p class="subhead" style="margin-top:34px">Теперь то же самое у нашего брокера:</p>
-  <p class="note-line" style="margin:6px 0 14px">TopFX — не отдельная платформа, а брокерская версия cTrader: в ней работают только аккаунты TopFX, тогда как обычное приложение поддерживает разных брокеров.</p>
-  <div class="checks">
-    <div class="chk"><input type="checkbox" id="b8"><label for="b8">Поставить <span class="t" data-t="topfx">TopFX cTrader</span> — <a href="https://apps.apple.com/cy/app/topfx-ctrader-forex-stocks/id850238682" target="_blank">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.topfx.ct" target="_blank">Google Play</a></label></div>
-    <div class="chk"><input type="checkbox" id="b9"><label for="b9">Сравнить с обычным cTrader <span class="hint">— чем отличается брендинг и пользовательский опыт</span></label></div>
+  <div class="group">
+    <h3>То же самое у нашего брокера</h3>
+    <p class="note"><span class="t" data-t="topfx">TopFX</span> — не отдельная платформа, а брокерская версия cTrader: в ней работают только аккаунты TopFX, тогда как обычное приложение поддерживает разных брокеров.</p>
+    <div class="checks">
+      <div class="chk"><input type="checkbox" id="b8"><label for="b8">Поставить TopFX cTrader — <a href="https://apps.apple.com/cy/app/topfx-ctrader-forex-stocks/id850238682" target="_blank">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.topfx.ct" target="_blank">Google Play</a></label></div>
+      <div class="chk"><input type="checkbox" id="b9"><label for="b9">Сравнить с обычным cTrader <span class="hint">— чем отличается брендинг и пользовательский опыт</span></label></div>
+    </div>
   </div>
 </section>
 
 <section>
-  <h2><span class="t" data-t="maestro">Maestro</span></h2>
-
-  <p class="lead">Maestro и Figma — оба с первой недели.</p>
+  <h2><span class="t" data-t="maestro">Maestro</span> — с первой недели</h2>
 
   <ol class="steps">
     <li><strong>Получи permanent token в YouTrack</strong> — Profile → Account Security → Permanent Tokens.</li>
@@ -275,6 +268,16 @@
     <li><strong>Сделай вайрфрейм через <code>/studio-mobile</code></strong> и задеплой его через <code>/studio-deploy</code>. Это твой <span class="t" data-t="lane">лейн</span>.</li>
     <li><strong>Прочитай пару эталонных тикетов</strong> в <code>knowledge-base/examples/yt-tickets/</code> — принятый у нас стиль постановки.</li>
   </ol>
+</section>
+
+<section>
+  <h2>Про компанию</h2>
+
+  <div class="checks">
+    <div class="chk"><input type="checkbox" id="a15"><label for="a15">Прочитать <strong>Benefits Directory</strong> и <strong>Cyprus Guide</strong> <span class="hint">— бенефиты Spotware и жизнь на Кипре. Ссылки во вкладке «Где что искать», обе работают через VPN</span></label></div>
+  </div>
+
+  <p class="note" style="margin-top:18px">Обучающий курс присылает learning &amp; development менеджер — он приходит сам в течение первого месяца.</p>
 </section>
 </div>
 
@@ -286,25 +289,25 @@
   <p class="lead">У нас две дизайн-системы, и у каждой своя роль.</p>
 
   <div class="meet">
-    <p class="meet-when">Источник правды</p>
+    <p class="eyebrow">Источник правды</p>
     <h3><span class="t" data-t="summer">DS cTrader Summer 2025</span></h3>
     <p>То, что реально используется в cTrader. При расхождении с Atlas правильный ответ здесь — и скажи команде, что разъехалось.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Новая, заточена под AI</p>
+    <p class="eyebrow">Новая, заточена под AI</p>
     <h3><span class="t" data-t="atlas">Atlas</span></h3>
     <p>Задумана как копия Summer 2025, но местами уже разошлась.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Три правила</p>
+    <p class="eyebrow">Три правила</p>
     <h3>Что стоит знать заранее</h3>
     <p>Компоненты с 🚫 — deprecated, у каждого есть замена в той же библиотеке. <code>accent/*</code> — только семантика: P&amp;L, ошибки, buy/sell, а не обычное selected-состояние. Слои фона идут по порядку: background/secondary → background/primary → buttonBackground/*.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Структура файлов</p>
+    <p class="eyebrow">Структура файлов</p>
     <h3><span class="t" data-t="jtbd">JTBD</span>-сценарии</h3>
     <p>Файлы в Figma сгруппированы по задачам пользователя: Discovery, Trading from Watchlist, Chart Trading, Positions / Modify, Algo, Control.</p>
   </div>
@@ -312,22 +315,20 @@
 
 <section>
   <h2>Как мы работаем</h2>
-  <p class="lead">Три материала, по которым видно, как устроена работа команды.</p>
-
-  <div class="meet">
-    <p class="meet-when">Основной источник</p>
+    <div class="meet">
+    <p class="eyebrow">Основной источник</p>
     <h3><a href="https://masrus.github.io/ai-first-design-workflow/" target="_blank">AI-first Design Workflow</a></h3>
     <p>Весь процесс: от брифа и исследования до передачи в разработку и дизайн-ревью.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Что уже собрано командой</p>
+    <p class="eyebrow">Что уже собрано командой</p>
     <h3><a href="https://masrus.github.io/ai-in-design-team/" target="_blank">ai-in-design-team</a></h3>
     <p>Проекты команды вокруг AI — Maestro, Broker Assets Generator и другие.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Цели квартала</p>
+    <p class="eyebrow">Цели квартала</p>
     <h3><a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">OKR и отчёты</a></h3>
     <p>Таблица команды: чем мы живём в этом квартале и как считаем результат.</p>
   </div>
@@ -336,28 +337,26 @@
 <section>
   <h2>Встречи</h2>
 
-  <p class="lead">Два регулярных сбора команды и 1:1.</p>
-
-  <div class="meet">
-    <p class="meet-when">Понедельник, 12:00–12:30</p>
+    <div class="meet">
+    <p class="eyebrow">Понедельник, 12:00–12:30</p>
     <h3>🤟 Design Planning</h3>
     <p>Планирование работы дизайн-команды на неделю: кто что берёт, что в приоритете, где нужна помощь.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Пятница, 17:00–18:00</p>
+    <p class="eyebrow">Пятница, 17:00–18:00</p>
     <h3>🍳 Смотрим макеты, штурмим и планируем</h3>
     <p>Совместный просмотр макетов, обсуждение идей, мозговой штурм. Сюда приносят и готовое, и сырое — это основное место, где решения обсуждаются всей командой.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Раз в неделю</p>
+    <p class="eyebrow">Раз в неделю</p>
     <h3>1:1 с Александром</h3>
     <p>Рабочие и нерабочие вопросы, планы, что мешает и чего не хватает. По конкретным проектам встречаемся отдельно, когда это нужно.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">Раз в неделю, в чате</p>
+    <p class="eyebrow">Раз в неделю, в чате</p>
     <h3>Product Design Peer Review</h3>
     <p>У каждого дизайнера свой день публикации. Выкладывай наработки — экраны, находки, развилки. Отсюда другие команды берут решения, и из этих же постов собираются отчёты.</p>
   </div>
@@ -368,13 +367,13 @@
   <p class="lead">Возьми небольшую задачу и проведи её целиком по процессу.</p>
 
   <div class="meet">
-    <p class="meet-when">До макета</p>
+    <p class="eyebrow">До макета</p>
     <h3>Блок-схема и вайрфреймы</h3>
     <p>На этих двух шагах становится видно, как задача устроена целиком.</p>
   </div>
 
   <div class="meet">
-    <p class="meet-when">По ходу работы</p>
+    <p class="eyebrow">По ходу работы</p>
     <h3>Покажи драфт команде</h3>
     <p>На промежуточном этапе обсуждать удобнее, чем по готовому макету. Раз в неделю выкладывай наработки в Product Design Peer Review.</p>
   </div>
@@ -421,26 +420,26 @@
 <section>
   <h2>Figma</h2>
 
-  <p class="kicker">Основное для мобайла</p>
+  <h3 class="grp">Основное для мобайла</h3>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/178868209" target="_blank">Мобилки</a></span><span class="v">Продуктовые файлы мобильного направления.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/234556274" target="_blank">Дизайн-системы</a></span><span class="v">Summer 2025, Atlas и остальные библиотеки.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/625607062" target="_blank">TopFX</a></span><span class="v">Наш собственный брокер.</span></div>
 
-  <p class="kicker" style="margin-top:38px">Рядом и полезно</p>
+  <h3 class="grp">Рядом и полезно</h3>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/542492516" target="_blank">For work</a></span><span class="v">Рабочие черновики.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/701997111" target="_blank">Chartix</a></span><span class="v">Графики и чарты.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/293521006" target="_blank">Copy</a></span><span class="v">Тексты и копирайт.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/202845346" target="_blank">Десктоп и веб</a></span><span class="v">cTrader Web, Windows.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/182017255" target="_blank">Mac cTrader</a></span><span class="v">Десктопное приложение под macOS.</span></div>
 
-  <p class="kicker" style="margin-top:38px">Другие направления</p>
+  <h3 class="grp">Другие направления</h3>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/178854089" target="_blank">Store</a></span><span class="v">Веб-стор и стор внутри приложения.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/292909951" target="_blank">cTrader Admin</a></span><span class="v">Брокерский бэк-офис.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/182390712" target="_blank">Маркетинг</a></span><span class="v">Лендинги, письма, промо.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/448025425" target="_blank">HR и внутренние продукты</a></span><span class="v">Внутренние инструменты компании.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/folder/287379096" target="_blank">Mailer</a></span><span class="v">Почтовые рассылки.</span></div>
 
-  <p class="kicker" style="margin-top:38px">Команды</p>
+  <h3 class="grp">Команды</h3>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/team/1319984029441159338" target="_blank">Designers</a></span><span class="v">Основная команда — все папки выше внутри неё.</span></div>
   <div class="row"><span class="k"><a href="https://www.figma.com/files/1319594932253726065/team/1472694981105698297" target="_blank">cBridge</a></span><span class="v">Отдельная команда: cBridge, antifraud, внутренняя CRM.</span></div>
 </section>
@@ -448,18 +447,18 @@
 <section>
   <h2>Остальное</h2>
 
-  <p class="kicker">Системы</p>
+  <h3 class="grp">Системы</h3>
   <div class="row"><span class="k">HR-портал</span><span class="v"><a href="https://spotware.peopleforce.io/" target="_blank">PeopleForce</a> — профиль, отпуска, документы, performance</span></div>
   <div class="row"><span class="k">OKR и отчёты</span><span class="v"><a href="https://docs.google.com/spreadsheets/d/1DGNITe_tW3OqsJY0zDqxb6FjosqfMZhM9-J9RyLAlHk/edit?gid=586685272#gid=586685272" target="_blank">Таблица команды</a></span></div>
   <div class="row"><span class="k">Бенефиты</span><span class="v"><a href="https://studio.vibe.spotwa.re/product/pr-002-benefits-directory/" target="_blank">Benefits Directory</a> <span class="vpn">VPN</span></span></div>
   <div class="row"><span class="k">Про Кипр</span><span class="v"><a href="https://studio.vibe.spotwa.re/general/cyprus-guide/" target="_blank">Cyprus Guide</a> <span class="vpn">VPN</span></span></div>
 
-  <p class="kicker" style="margin-top:38px">Внутри Maestro</p>
+  <h3 class="grp">Внутри Maestro</h3>
   <div class="row"><span class="k">База знаний</span><span class="v"><code>knowledge-base/</code> — company, principles, users, team-learnings</span></div>
   <div class="row"><span class="k">Глоссарий</span><span class="v"><code>knowledge-base/domain.md</code> — трейдинговые термины, пригодится в первые недели</span></div>
   <div class="row"><span class="k">Каталог компонентов</span><span class="v"><code>studio/.ds-catalog.md</code> — источник правды по пропсам Atlas</span></div>
 
-  <p class="kicker" style="margin-top:38px">Референсы</p>
+  <h3 class="grp">Референсы</h3>
   <div class="row"><span class="k">iOS</span><span class="v"><a href="https://developer.apple.com/design/human-interface-guidelines/designing-for-ios" target="_blank">Apple HIG</a></span></div>
   <div class="row"><span class="k">Apple ресурсы</span><span class="v"><a href="https://developer.apple.com/design/resources/" target="_blank">SF Pro и другое</a></span></div>
   <div class="row"><span class="k">Android</span><span class="v"><a href="https://m3.material.io/" target="_blank">Material Design 3</a></span></div>
